@@ -1,0 +1,6 @@
+{
+  "name": "Zekra Zone",
+  "description": "Zekra Zone is where meaningful moments become lasting memories. Personalized memory journals, heirloom photo albums, keepsake boxes, and custom gifts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
